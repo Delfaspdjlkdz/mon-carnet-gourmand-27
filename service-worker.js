@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mon-carnet-gourmand-v8-nutrition65';
+const CACHE_NAME = 'mon-carnet-gourmand-v9-inspiration';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
