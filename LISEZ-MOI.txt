@@ -2,3 +2,6 @@ VERSION DE TEST — Ne remplace pas ton application principale avant validation.
 Ce ZIP contient index.html avec les fonctions de partage entre membres à tester.
 Attention : il utilise le même Supabase que ton application principale. Les envois de test sont réels.
 Les autres fichiers PWA du dépôt restent inchangés.
+
+
+Collection équilibre : publier index.html et service-worker.js dans le dépôt existant. Ouvrir le carnet, se connecter, puis choisir Ajouter les 65 recettes. Ne pas utiliser la restauration de sauvegarde pour cet ajout. Les photos et valeurs nutritionnelles ne sont pas incluses.
